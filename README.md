@@ -1,5 +1,5 @@
-# BigQueryのクエリをテストするためのツール
-<img alt="Run pytest" src="https://github.com/tamanobi/bq-query-unittest/workflows/Run%20Tests/badge.svg">
+# Tokyo-Tuning
+<img alt="Run pytest" src="https://github.com/tamanobi/Tokyo-Tuning/workflows/Run%20Tests/badge.svg">
 
 BigQueryへのクエリロジックのテストができます
 
